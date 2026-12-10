@@ -1,17 +1,24 @@
 # Engenharia de agentes
 
-Projeto #8 — Gerenciador de Fichas e Rolagem de Dados para RPG  
+Projeto #8 — Gerenciador de Fichas e Rolagem de Dados para RPG
+
 Chave `E26-2A-DFD0-D6A0-497A-6BF1`
 
 ## Harness e coordenação
 
 O desenvolvimento utilizou o harness de agentes do Codex. Um agente coordenador distribuiu tarefas, definiu o contrato JSON entre interface e servidor e integrou as entregas. Três agentes especializados trabalharam na mesma subpasta, com um agente independente dedicado aos testes. Cada agente usou a skill correspondente abaixo; os arquivos dessas skills estão incluídos no repositório.
 
-## Agentes utilizados
+## Agente 1 — Backend e dados
 
-1. **Backend e dados:** implementou Cloudflare Pages Functions, autenticação Discord OAuth2, esquema D1, autorização das fichas e rolagem no servidor. Skill: [serverless-d1-discord](skills/serverless-d1-discord/SKILL.md).
-2. **Interface:** implementou HTML5, CSS3 e JavaScript puro, formulários de fichas, modificadores, rolagens e histórico responsivo. Skill: [vanilla-dom-ui](skills/vanilla-dom-ui/SKILL.md).
-3. **Teste e validação:** verificou a migração, autenticação simulada, regras de entrada e autorização, persistência e histórico de rolagens. Skill: [teste-validacao](skills/teste-validacao/SKILL.md).
+Implementou Cloudflare Pages Functions, autenticação Discord OAuth2, esquema D1, autorização das fichas e rolagem no servidor. Skill: [serverless-d1-discord](skills/serverless-d1-discord/SKILL.md).
+
+## Agente 2 — Interface
+
+Implementou HTML5, CSS3 e JavaScript puro, formulários de fichas, modificadores, rolagens e histórico responsivo. Skill: [vanilla-dom-ui](skills/vanilla-dom-ui/SKILL.md).
+
+## Agente 3 — Teste e validação
+
+Verificou a migração, autenticação simulada, regras de entrada e autorização, persistência e histórico de rolagens. Skill: [teste-validacao](skills/teste-validacao/SKILL.md).
 
 ## Verificação
 
