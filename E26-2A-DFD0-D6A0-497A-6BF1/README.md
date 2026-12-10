@@ -3,7 +3,7 @@
 Projeto #8 de Davi Cunha Mayer Vanelli, turma 2A.
 
 **Chave única:** `E26-2A-DFD0-D6A0-497A-6BF1`  
-**URL_CLOUDFLARE:** a configurar após a publicação.
+**URL_CLOUDFLARE:** https://fichas-rpg-davi.pages.dev
 
 Aplicação em HTML5, CSS3 e JavaScript puro para criar fichas vinculadas a um perfil Discord. As rolagens e os modificadores aplicados aos testes são calculados nas Cloudflare Pages Functions; fichas, usuários, sessões e histórico compartilhado ficam no Cloudflare D1. Os dados suportados são d4, d6, d8, d10, d12 e d20.
 
